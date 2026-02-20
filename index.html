@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Électricien Bâtiment | Installation & Dépannage</title>
+    <meta name="description" content="Électricien bâtiment professionnel. Installation, rénovation, dépannage électrique rapide et sécurisé. Devis gratuit.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<script>
+function reveal() {
+  let reveals = document.querySelectorAll(".reveal");
+
+  for (let i = 0; i < reveals.length; i++) {
+    let windowHeight = window.innerHeight;
+    let elementTop = reveals[i].getBoundingClientRect().top;
+    let elementVisible = 100;
+
+    if (elementTop < windowHeight - elementVisible) {
+      reveals[i].classList.add("active");
+    }
+  }
+}
+
+window.addEventListener("scroll", reveal);
+</script>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                ⚡ Électricien Pro
+            </div>
+
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#realisations">Réalisations</a></li>
+                    <li><a href="#temoignages">Témoignages</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Menu mobile -->
+            <div class="menu-toggle">
+                ☰
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="accueil" class="hero hero-1">
+    <div class="container hero-content">
+        <div class="hero-text">
+            <h1>Votre sécurité, ma priorité ⚡</h1>
+            <p>Des installations électriques fiables et conformes aux normes, réalisées avec passion et professionnalisme pour protéger vos espaces.</p>
+        </div>
+        <div class="hero-image">
+            <img src="images/electricien-chantier.jpg" alt="Électricien au travail">
+        </div>
+    </div>
+</section>
+
+
+    <!-- ===== A PROPOS ===== -->
+<section id="apropos" class="about">
+    <div class="container about-content">
+
+        <div class="about-image">
+            <img src="images/electricien-profil.jpg" alt="AKUESSON ADOVI BIENVENU">
+        </div>
+
+        <div class="about-text">
+            <h2>À propos de moi</h2>
+
+            <h3> Je m'appelle AKUESSON ADOVI BIENVENU</h3>
+
+            <p>
+                Électricien bâtiment qualifié avec plusieurs années d’expérience
+                dans les installations électriques résidentielles et professionnelles.
+            </p>
+
+            <p>
+                Je réalise des travaux fiables, sécurisés et conformes aux normes,
+                avec un souci constant du détail et de la satisfaction client.
+            </p>
+
+            <div class="about-highlights">
+                <div class="highlight">
+                    <span>✔</span>
+                    <p>Respect strict des normes</p>
+                </div>
+
+                <div class="highlight">
+                    <span>⚡</span>
+                    <p>Intervention rapide</p>
+                </div>
+
+                <div class="highlight">
+                    <span>⭐</span>
+                    <p>Travail propre et soigné</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+   <!-- ===== SERVICES PREMIUM ===== -->
+<section id="services" class="services">
+    <div class="container">
+
+        <h2 class="section-title">Mes Services</h2>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-house"></i>
+                </div>
+                <h3>Installation complète</h3>
+                <p>
+                    Mise en place complète de systèmes électriques pour maisons neuves,
+                    immeubles et bâtiments professionnels.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+                <h3>Rénovation électrique</h3>
+                <p>
+                    Modernisation et mise aux normes de vos installations
+                    anciennes pour plus de sécurité et performance.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+                <h3>Dépannage rapide</h3>
+                <p>
+                    Intervention efficace pour toute panne,
+                    court-circuit ou dysfonctionnement électrique.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fa-solid fa-lightbulb"></i>
+                </div>
+                <h3>Installation d’éclairage</h3>
+                <p>
+                    Pose de luminaires modernes, éclairage LED
+                    et solutions économiques et durables.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+  <!-- ===== REALISATIONS ===== -->
+<section id="realisations" class="portfolio">
+    <div class="container">
+        <h2 class="section-title">Mes Réalisations</h2>
+        <p class="section-subtitle">
+            Découvrez quelques-unes de mes installations électriques récentes.
+        </p>
+
+        <div class="portfolio-grid">
+
+            <!-- Projet 1 -->
+            <div class="portfolio-card">
+                <div class="video-wrapper">
+                    <video controls>
+                        <source src="videos/projet1.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la vidéo.
+                    </video>
+                    <span class="badge">Installation Maison</span>
+                </div>
+                <h3>Installation complète résidentielle</h3>
+                <p>Mise en conformité + tableau électrique moderne.</p>
+            </div>
+
+            <!-- Projet 2 -->
+            <div class="portfolio-card">
+                <div class="video-wrapper">
+                    <video controls>
+                        <source src="videos/projet2.mp4" type="video/mp4">
+                    </video>
+                    <span class="badge">Local Pro</span>
+                </div>
+                <h3>Électricité magasin</h3>
+                <p>Éclairage LED économique et sécurisé.</p>
+            </div>
+
+            <!-- Projet 3 -->
+            <div class="portfolio-card">
+                <div class="video-wrapper">
+                    <video controls>
+                        <source src="videos/projet3.mp4" type="video/mp4">
+                    </video>
+                    <span class="badge">Dépannage</span>
+                </div>
+                <h3>Dépannage urgent</h3>
+                <p>Intervention rapide et sécurisée.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- ===== TEMOIGNAGES STRUCTURE PRO ===== -->
+<section id="temoignages" class="testimonials">
+    <div class="container">
+
+        <h2 class="section-title">Témoignages Clients</h2>
+
+        <!-- Témoignage 1 -->
+        <div class="testimonial-box">
+
+            <div class="testimonial-img">
+                <img src="images/client1.jpg" alt="Client">
+            </div>
+
+            <div class="testimonial-text">
+                <span class="quote">
+                    "Installation électrique complète réalisée avec sérieux.
+                    Travail propre et conforme aux normes."
+                </span>
+
+                <div class="client-info">
+                    <span class="client-name">Jean Koffi</span>
+                    <span class="client-role">Propriétaire de maison</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Témoignage 2 -->
+        <div class="testimonial-box">
+
+            <div class="testimonial-img">
+                <img src="images/client2.jpg" alt="Client">
+            </div>
+
+            <div class="testimonial-text">
+                <span class="quote">
+                    "Intervention rapide et efficace. Service professionnel
+                    et transparent."
+                </span>
+
+                <div class="client-info">
+                    <span class="client-name">Aminata Mensah</span>
+                    <span class="client-role">Commerçante</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+     <!-- ===== POURQUOI NOUS CHOISIR ===== -->
+<section class="why">
+    <div class="container">
+
+        <h2 class="section-title">Pourquoi me choisir ?</h2>
+
+        <div class="why-grid">
+
+            <div class="why-box reveal">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Sécurité garantie</h3>
+                <p>Installations conformes aux normes en vigueur.</p>
+            </div>
+
+            <div class="why-box reveal">
+                <i class="fa-solid fa-bolt"></i>
+                <h3>Intervention rapide</h3>
+                <p>Dépannage et assistance rapide en cas d’urgence.</p>
+            </div>
+
+            <div class="why-box reveal">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+                <h3>Travail soigné</h3>
+                <p>Chantiers propres et finitions professionnelles.</p>
+            </div>
+
+            <div class="why-box reveal">
+                <i class="fa-solid fa-star"></i>
+                <h3>Satisfaction client</h3>
+                <p>Un service fiable et transparent.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+  <!-- ===== CONTACT PREMIUM ===== -->
+<section id="contact" class="contact">
+    <div class="container">
+
+        <h2 class="section-title">Contactez-moi</h2>
+
+        <div class="contact-wrapper">
+
+            <!-- FORMULAIRE -->
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="input-group">
+                        <input type="text" id="name" required>
+                        <label>Votre nom</label>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="tel" id="phone" required>
+                        <label>Votre téléphone</label>
+                    </div>
+
+                    <div class="input-group">
+                        <textarea id="message" required></textarea>
+                        <label>Votre message</label>
+                    </div>
+
+                    <button type="submit" class="btn">Envoyer le message</button>
+
+                    <p id="formMessage" class="form-message"></p>
+                </form>
+            </div>
+
+            <!-- INFOS -->
+            <div class="contact-info">
+    <h3>Mes Coordonnées</h3>
+
+    <div class="info-item">
+        <span class="info-icon">📍</span>
+        <span class="info-text">Lomé, Togo</span>
+    </div>
+
+    <div class="info-item">
+        <span class="info-icon">📞</span>
+        <span class="info-text">+228 99 27 84 30</span>
+    </div>
+
+    <div class="info-item">
+        <span class="info-icon">📧</span>
+        <span class="info-text">bienvenuakuesson501@gmail.com</span>
+    </div>
+
+    <div class="info-item">
+        <span class="info-icon">⏰</span>
+        <span class="info-text">Disponible 7j/7 – 8h à 20h</span>
+    </div>
+</div>
+
+
+    </div>
+</section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 @Akue Électricien Bâtiment - Tous droits réservés</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
